@@ -97,9 +97,7 @@ export function HomeClient() {
                                 <span className="w-2 h-2 bg-green-400 rounded-full animate-pulse" />
                             </div>
 
-                            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold font-heading leading-tight text-left">
-                                {PROJECT_INFO.name}
-                            </h1>
+                       
 
 
 
